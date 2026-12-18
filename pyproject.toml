@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bl-draft-checker"
+version = "0.1.0"
+description = "Compare draft bill of lading fields against invoice/packing-list fields and report material vs cosmetic mismatches."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Adarsh Tiwari", email = "adarsh@bricsocean.com" }]
+keywords = ["logistics", "bill-of-lading", "shipping", "freight-forwarding", "document-checking"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business",
+]
+
+[project.scripts]
+bl-draft-check = "bl_draft_checker.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
