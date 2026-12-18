@@ -1,0 +1,14 @@
+{
+  "shipper": "ACME EXPORTS PVT. LTD., MUMBAI, INDIA",
+  "consignee": "Example Imports LLC, Dubai, UAE",
+  "notify_party": "Example Imports LLC, Dubai, UAE",
+  "port_of_loading": "NHAVA SHEVA INDIA",
+  "port_of_discharge": "Jebel Ali, UAE",
+  "vessel": "MV Example Star",
+  "voyage": "012E",
+  "container_number": "EXMU 123456 7",
+  "seal_number": "SL123465",
+  "packages": "250 cartons",
+  "gross_weight_kg": "1,250.50 KG",
+  "marks_and_numbers": "ACME/DXB/001-250"
+}
